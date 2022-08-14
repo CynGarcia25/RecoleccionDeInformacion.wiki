@@ -16,6 +16,7 @@ La ley que puede haber sido vulnerada es la "Ley de Protección de los Datos Per
 
 Podría denunciarlo en el siguiente link: https://www.argentina.gob.ar/servicio/denunciar-incumplimientos-de-la-ley-de-proteccion-de-datos-personales.
 Debo seguir los pasos que allí se indiquen.
+si denunciaria por difundir informacion personal sin mi consentimiento. 
 
 ------------------------------------------------------------------------------------------------------------------------------------
 
